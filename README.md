@@ -1,0 +1,2 @@
+# uygulamasozlesmesi
+Gizlilik Sözleşmesi
